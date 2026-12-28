@@ -1,0 +1,416 @@
+{
+ "slug": "camerarius",
+ "title": {
+  "original": "Symbolorum et emblematum centuriae",
+  "ru": "Символы и эмблемы (1605)",
+  "en": "Symbols and Emblems (1605)",
+  "fr": "Symboles et emblèmes (1605)"
+ },
+ "author": "Joachim Camerarius",
+ "place": "Nürnberg",
+ "year": 1605,
+ "libThumb": "lib-thumb.webp",
+ "libAuthor": {
+  "ru": "Иоахим Камерарий",
+  "en": "Joachim Camerarius",
+  "fr": "Joachim Camerarius"
+ },
+ "libTitle": {
+  "ru": "Символы и эмблемы (1605)",
+  "en": "Symbols and Emblems (1605)",
+  "fr": "Symboles et emblèmes (1605)"
+ },
+ "libDesc": {
+  "ru": "Четыреста растений, зверей, птиц и рыб: чему каждый учит человека",
+  "en": "Four hundred plants, animals, birds and fish, and what each one teaches",
+  "fr": "Quatre cents plantes, animaux, oiseaux et poissons, et ce que chacun enseigne"
+ },
+ "ui": {
+  "ru": {
+   "tabs": [
+    "Книга",
+    "Растения",
+    "Звери",
+    "Птицы",
+    "Рыбы"
+   ],
+   "h1": "Символы и эмблемы",
+   "by": "Иоахим Камерарий, 1605 год",
+   "lead": "Врач из Нюрнберга собрал четыреста растений, зверей, птиц и рыб. Он пересказал, что о них писали древние, и объяснил, чему каждый учит человека.",
+   "parts": [
+    {
+     "h": "Растения",
+     "s": "лавр, роза, пальма",
+     "p": "Деревья, травы и цветы. С них Камерарий начал книгу."
+    },
+    {
+     "h": "Звери",
+     "s": "слон, лев, единорог",
+     "p": "Настоящие и сказочные: от слона и льва до единорога."
+    },
+    {
+     "h": "Птицы и насекомые",
+     "s": "орёл, феникс, пчела",
+     "p": "Орлы, лебеди и журавли, а в конце пчёлы, цикады и мотыльки."
+    },
+    {
+     "h": "Рыбы и змеи",
+     "s": "кит, краб, саламандра",
+     "p": "Киты, рыбы, раки, лягушки и змеи. Эту часть закончил сын Камерария."
+    }
+   ],
+   "titleAlt": "Титульный лист части: {h}",
+   "how": "Как устроена эмблема",
+   "spreadAlt": "Разворот книги 1605 года: слева рассказ, справа девиз, гравюра и двустишие",
+   "how4": [
+    [
+     "Справа сверху",
+     "девиз, короткая мысль: «Господь усмотрит»"
+    ],
+    [
+     "Под ним",
+     "гравюра: орёл на земном шаре"
+    ],
+    [
+     "Внизу",
+     "две строки стихов"
+    ],
+    [
+     "Слева",
+     "рассказ Камерария: что писали об этом древние и что это значит"
+    ]
+   ],
+   "open": "Открыть эту эмблему",
+   "diff": "Чем она отличается от Рипы",
+   "ripa": [
+    "Лесть у Рипы",
+    "женщина с флейтой",
+    "Гравюра из книги Рипы: Лесть, женщина с флейтой"
+   ],
+   "cam": [
+    "Лесть у Камерария",
+    "хамелеон",
+    "Гравюра из книги Камерария: хамелеон"
+   ],
+   "diffP": "Рипа изображает понятие в виде человека с предметами. У Камерария чаще всего один герой и одна мысль. Такой рисунок легче сделать маленьким, вписать в круг или превратить в татуировку.",
+   "used": "Где пригодились рисунки",
+   "used2": [
+    [
+     "Потолок в замке",
+     "Около 1600 года в замке города Диллинген, в Баварии, расписали деревянный потолок рыцарского зала. Образцом для сорока ромбов была книга Камерария. Замок стоит и сейчас, в нём работают суд и налоговая служба."
+    ],
+    [
+     "Школьные медали",
+     "В Альтдорфе под Нюрнбергом ученикам вручали в награду медали с эмблемами. Часть медалей сделали по рисункам из этой книги."
+    ]
+   ],
+   "made": "Кто делал книгу",
+   "facts": [
+    [
+     "Собрал",
+     "Иоахим Камерарий, врач и ботаник"
+    ],
+    [
+     "Гравюры",
+     "Ханс Зибмахер"
+    ],
+    [
+     "Стихи",
+     "в первых трёх частях в основном Иоахим Юнгерман и Конрад Риттерсхаузен"
+    ],
+    [
+     "Завершил",
+     "Людвиг Камерарий, сын. Четвёртую часть он закончил после смерти отца"
+    ],
+    [
+     "Перевод",
+     "полный, с латыни, по изданию 1605 года"
+    ]
+   ],
+   "note": "Слово под названием, например «Лесть», и раздел «Что это значит» написали мы по тексту книги.",
+   "means": "Что это значит",
+   "onEng": "На гравюре",
+   "story": "История",
+   "motto": "Девиз",
+   "q": [
+    "«",
+    "»"
+   ],
+   "writes": "Что пишет Камерарий",
+   "more": "Читать полностью",
+   "back": "К списку",
+   "of": "{i} из {n}",
+   "pager": "Листание эмблем",
+   "prev": "Предыдущая эмблема",
+   "next": "Следующая эмблема",
+   "engAlt": "Гравюра: {t}",
+   "textErr": "Текст не загрузился. Откройте страницу заново."
+  },
+  "en": {
+   "tabs": [
+    "Book",
+    "Plants",
+    "Animals",
+    "Birds",
+    "Fish"
+   ],
+   "h1": "Symbols and Emblems",
+   "by": "Joachim Camerarius, 1605",
+   "lead": "A physician from Nuremberg gathered four hundred plants, animals, birds and fish. He retold what the ancients wrote about them and explained what each one teaches.",
+   "parts": [
+    {
+     "h": "Plants",
+     "s": "laurel, rose, palm",
+     "p": "Trees, herbs and flowers. Camerarius began his book with them."
+    },
+    {
+     "h": "Animals",
+     "s": "elephant, lion, unicorn",
+     "p": "Real and legendary: from the elephant and the lion to the unicorn."
+    },
+    {
+     "h": "Birds and insects",
+     "s": "eagle, phoenix, bee",
+     "p": "Eagles, swans and cranes, and at the end bees, cicadas and moths."
+    },
+    {
+     "h": "Fish and snakes",
+     "s": "whale, crab, salamander",
+     "p": "Whales, fish, crayfish, frogs and snakes. The son of Camerarius finished this part."
+    }
+   ],
+   "titleAlt": "Title page of the part: {h}",
+   "how": "How an emblem works",
+   "spreadAlt": "An opening from the 1605 book: the story on the left, the motto, engraving and couplet on the right",
+   "how4": [
+    [
+     "Top right",
+     "the motto, a short thought: “The Lord will provide”"
+    ],
+    [
+     "Below it",
+     "the engraving: an eagle on a globe"
+    ],
+    [
+     "At the bottom",
+     "two lines of verse"
+    ],
+    [
+     "On the left",
+     "the story told by Camerarius: what the ancients wrote about it and what it means"
+    ]
+   ],
+   "open": "Open this emblem",
+   "diff": "How it differs from Ripa",
+   "ripa": [
+    "Flattery in Ripa",
+    "a woman with a flute",
+    "Engraving from Ripa’s book: Flattery, a woman with a flute"
+   ],
+   "cam": [
+    "Flattery in Camerarius",
+    "a chameleon",
+    "Engraving from the book by Camerarius: a chameleon"
+   ],
+   "diffP": "Ripa shows an idea as a person with objects. Camerarius most often has one hero and one thought. Such a drawing is easier to make small, to fit into a circle or to turn into a tattoo.",
+   "used": "Where the drawings were used",
+   "used2": [
+    [
+     "A castle ceiling",
+     "Around 1600 the wooden ceiling of the knights’ hall was painted in the castle of Dillingen, in Bavaria. The book by Camerarius was the model for forty of its diamond panels. The castle still stands, and a court and a tax office work in it."
+    ],
+    [
+     "School medals",
+     "In Altdorf, near Nuremberg, pupils were given medals with emblems as prizes. Some of the medals were made from the drawings in this book."
+    ]
+   ],
+   "made": "Who made the book",
+   "facts": [
+    [
+     "Compiled by",
+     "Joachim Camerarius, physician and botanist"
+    ],
+    [
+     "Engravings",
+     "Hans Sibmacher"
+    ],
+    [
+     "Verses",
+     "in the first three parts mostly Joachim Jungermann and Konrad Rittershausen"
+    ],
+    [
+     "Finished by",
+     "Ludwig Camerarius, his son. He finished the fourth part after his father’s death"
+    ],
+    [
+     "Translation",
+     "complete, from the Latin, after the 1605 edition"
+    ]
+   ],
+   "note": "The word under the name, for example “Flattery”, and the section “What it means” were written by us from the text of the book.",
+   "means": "What it means",
+   "onEng": "In the engraving",
+   "story": "The story",
+   "motto": "Motto",
+   "q": [
+    "“",
+    "”"
+   ],
+   "writes": "What Camerarius writes",
+   "more": "Read in full",
+   "back": "To the list",
+   "of": "{i} of {n}",
+   "pager": "Browse the emblems",
+   "prev": "Previous emblem",
+   "next": "Next emblem",
+   "engAlt": "Engraving: {t}",
+   "textErr": "The text did not load. Please open the page again."
+  },
+  "fr": {
+   "tabs": [
+    "Livre",
+    "Plantes",
+    "Animaux",
+    "Oiseaux",
+    "Poissons"
+   ],
+   "h1": "Symboles et emblèmes",
+   "by": "Joachim Camerarius, 1605",
+   "lead": "Un médecin de Nuremberg a réuni quatre cents plantes, animaux, oiseaux et poissons. Il a raconté ce que les anciens en écrivaient et expliqué ce que chacun enseigne à l’homme.",
+   "parts": [
+    {
+     "h": "Plantes",
+     "s": "laurier, rose, palmier",
+     "p": "Arbres, herbes et fleurs. Camerarius a commencé son livre par elles."
+    },
+    {
+     "h": "Animaux",
+     "s": "éléphant, lion, licorne",
+     "p": "Réels et légendaires : de l’éléphant et du lion à la licorne."
+    },
+    {
+     "h": "Oiseaux et insectes",
+     "s": "aigle, phénix, abeille",
+     "p": "Aigles, cygnes et grues, puis, à la fin, abeilles, cigales et papillons."
+    },
+    {
+     "h": "Poissons et serpents",
+     "s": "baleine, crabe, salamandre",
+     "p": "Baleines, poissons, écrevisses, grenouilles et serpents. Le fils de Camerarius a terminé cette partie."
+    }
+   ],
+   "titleAlt": "Page de titre de la partie : {h}",
+   "how": "Comment est fait un emblème",
+   "spreadAlt": "Double page du livre de 1605 : à gauche le récit, à droite la devise, la gravure et le distique",
+   "how4": [
+    [
+     "En haut à droite",
+     "la devise, une pensée courte : « Le Seigneur pourvoira »"
+    ],
+    [
+     "Dessous",
+     "la gravure : un aigle sur un globe"
+    ],
+    [
+     "En bas",
+     "deux vers"
+    ],
+    [
+     "À gauche",
+     "le récit de Camerarius : ce que les anciens en écrivaient et ce que cela signifie"
+    ]
+   ],
+   "open": "Ouvrir cet emblème",
+   "diff": "En quoi il diffère de Ripa",
+   "ripa": [
+    "La flatterie chez Ripa",
+    "une femme à la flûte",
+    "Gravure du livre de Ripa : la Flatterie, une femme à la flûte"
+   ],
+   "cam": [
+    "La flatterie chez Camerarius",
+    "un caméléon",
+    "Gravure du livre de Camerarius : un caméléon"
+   ],
+   "diffP": "Ripa représente une idée par un personnage avec des objets. Chez Camerarius, il y a le plus souvent un seul héros et une seule pensée. Un tel dessin est plus facile à réduire, à inscrire dans un cercle ou à transformer en tatouage.",
+   "used": "Où les dessins ont servi",
+   "used2": [
+    [
+     "Le plafond d’un château",
+     "Vers 1600, au château de Dillingen, en Bavière, on a peint le plafond de bois de la salle des chevaliers. Le livre de Camerarius a servi de modèle pour quarante losanges. Le château existe toujours : un tribunal et un service des impôts y travaillent."
+    ],
+    [
+     "Des médailles scolaires",
+     "À Altdorf, près de Nuremberg, on remettait aux élèves des médailles à emblèmes en récompense. Une partie des médailles a été faite d’après les dessins de ce livre."
+    ]
+   ],
+   "made": "Qui a fait le livre",
+   "facts": [
+    [
+     "Réuni par",
+     "Joachim Camerarius, médecin et botaniste"
+    ],
+    [
+     "Gravures",
+     "Hans Sibmacher"
+    ],
+    [
+     "Vers",
+     "dans les trois premières parties, surtout Joachim Jungermann et Konrad Rittershausen"
+    ],
+    [
+     "Terminé par",
+     "Ludwig Camerarius, son fils. Il a achevé la quatrième partie après la mort de son père"
+    ],
+    [
+     "Traduction",
+     "complète, du latin, d’après l’édition de 1605"
+    ]
+   ],
+   "note": "Le mot sous le nom, par exemple « La flatterie », et la partie « Ce que cela signifie » ont été écrits par nous d’après le texte du livre.",
+   "means": "Ce que cela signifie",
+   "onEng": "Sur la gravure",
+   "story": "L’histoire",
+   "motto": "Devise",
+   "q": [
+    "« ",
+    " »"
+   ],
+   "writes": "Ce qu’écrit Camerarius",
+   "more": "Lire en entier",
+   "back": "À la liste",
+   "of": "{i} sur {n}",
+   "pager": "Parcourir les emblèmes",
+   "prev": "Emblème précédent",
+   "next": "Emblème suivant",
+   "engAlt": "Gravure : {t}",
+   "textErr": "Le texte ne s’est pas chargé. Ouvrez la page de nouveau."
+  }
+ },
+ "size": {
+  "titul1": [
+   900,
+   1417
+  ],
+  "titul2": [
+   900,
+   1318
+  ],
+  "titul3": [
+   900,
+   1358
+  ],
+  "titul4": [
+   900,
+   1286
+  ],
+  "razvorot": [
+   1720,
+   1275
+  ],
+  "ripa-lest": [
+   1104,
+   1338
+  ]
+ }
+}
