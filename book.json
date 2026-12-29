@@ -133,7 +133,7 @@
      "полный, с латыни, по изданию 1605 года"
     ]
    ],
-   "note": "Слово под названием, например «Лесть», и раздел «Что это значит» написали мы по тексту книги.",
+   "note": "Короткие слова к гравюрам, например «Лесть», названия групп и раздел «Что это значит» написали мы по тексту книги.",
    "means": "Что это значит",
    "onEng": "На гравюре",
    "story": "История",
@@ -260,7 +260,7 @@
      "complete, from the Latin, after the 1605 edition"
     ]
    ],
-   "note": "The word under the name, for example “Flattery”, and the section “What it means” were written by us from the text of the book.",
+   "note": "The short words for the engravings, for example “Flattery”, the names of the groups and the section “What it means” were written by us from the text of the book.",
    "means": "What it means",
    "onEng": "In the engraving",
    "story": "The story",
@@ -387,7 +387,7 @@
      "complète, du latin, d’après l’édition de 1605"
     ]
    ],
-   "note": "Le mot sous le nom, par exemple « La flatterie », et la partie « Ce que cela signifie » ont été écrits par nous d’après le texte du livre.",
+   "note": "Les mots courts qui accompagnent les gravures, par exemple « La flatterie », les noms des groupes et la partie « Ce que cela signifie » ont été écrits par nous d’après le texte du livre.",
    "means": "Ce que cela signifie",
    "onEng": "Sur la gravure",
    "story": "L’histoire",
@@ -1041,5 +1041,29 @@
    1104,
    1338
   ]
+ },
+ "imgV": {
+  "3-002": 2,
+  "3-012": 2,
+  "3-031": 2,
+  "3-032": 2,
+  "3-033": 2,
+  "3-041": 2,
+  "3-057": 2,
+  "3-058": 2,
+  "3-059": 2,
+  "3-060": 2,
+  "3-061": 2,
+  "3-063": 2,
+  "3-071": 2,
+  "3-085": 2,
+  "4-005": 2,
+  "4-007": 2,
+  "4-008": 2,
+  "4-009": 2,
+  "4-010": 2,
+  "4-011": 2,
+  "4-018": 2,
+  "4-082": 2
  }
 }
