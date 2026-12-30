@@ -155,10 +155,13 @@
     ],
     [
      "Перевод",
-     "полный, с латыни, по изданию 1605 года"
+     "полный, с латыни, по изданию 1605 года"
+    ],
+    [
+     "Добавлено\nмной",
+     "короткие слова к гравюрам, например «Лесть», названия групп и раздел «Что это значит», по тексту книги"
     ]
    ],
-   "note": "Короткие слова к гравюрам, например «Лесть», названия групп и раздел «Что это значит» написали мы по тексту книги.",
    "means": "Что это значит",
    "onEng": "На гравюре",
    "story": "История",
@@ -307,10 +310,13 @@
     ],
     [
      "Translation",
-     "complete, from the Latin, after the 1605 edition"
+     "complete, from the Latin, after the 1605 edition"
+    ],
+    [
+     "Added\nby me",
+     "the short words for the engravings, for example “Flattery”, the names of the groups and the section “What it means”, from the text of the book"
     ]
    ],
-   "note": "The short words for the engravings, for example “Flattery”, the names of the groups and the section “What it means” were written by us from the text of the book.",
    "means": "What it means",
    "onEng": "In the engraving",
    "story": "The story",
@@ -459,10 +465,13 @@
     ],
     [
      "Traduction",
-     "complète, du latin, d’après l’édition de 1605"
+     "complète, du latin, d’après l’édition de 1605"
+    ],
+    [
+     "Ajouté\npar moi",
+     "les mots courts qui accompagnent les gravures, par exemple « La flatterie », les noms des groupes et la partie « Ce que cela signifie », d’après le texte du livre"
     ]
    ],
-   "note": "Les mots courts qui accompagnent les gravures, par exemple « La flatterie », les noms des groupes et la partie « Ce que cela signifie » ont été écrits par nous d’après le texte du livre.",
    "means": "Ce que cela signifie",
    "onEng": "Sur la gravure",
    "story": "L’histoire",
