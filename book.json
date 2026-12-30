@@ -40,6 +40,31 @@
     "Птицы",
     "Рыбы"
    ],
+   "rows": [
+    "О книге",
+    "Как устроена эмблема",
+    "Отличие от Рипы",
+    "Где пригодились",
+    "Кто делал книгу"
+   ],
+   "ends": [
+    [
+     "По промыслу Божию всё расцветёт",
+     "Картина с титульного листа: дерево с плодами за плетёной оградой, рядом восходит солнце"
+    ],
+    [
+     "Угодно чистое благочестие",
+     "Картина с титульного листа: слон тянет хобот к лучу с неба"
+    ],
+    [
+     "При веянии Зефиров",
+     "Картина с титульного листа: лебеди на воде, с облака дует ветер"
+    ],
+    [
+     "Ввысь очи",
+     "Картина с титульного листа: большая рыба на волнах, в небе звёзды"
+    ]
+   ],
    "h1": "Символы и эмблемы",
    "by": "Иоахим Камерарий, 1605 год",
    "lead": "Врач из Нюрнберга собрал четыреста растений, зверей, птиц и рыб. Он пересказал, что о них писали древние, и объяснил, чему каждый учит человека.",
@@ -167,6 +192,31 @@
     "Birds",
     "Fish"
    ],
+   "rows": [
+    "About",
+    "How an emblem works",
+    "How it differs from Ripa",
+    "Where it was used",
+    "Who made the book"
+   ],
+   "ends": [
+    [
+     "With God providing, all things will flower",
+     "Picture from the title page: a fruit tree inside a wicker fence, the sun rising beside it"
+    ],
+    [
+     "Pure piety pleases",
+     "Picture from the title page: an elephant lifting its trunk to a ray from the sky"
+    ],
+    [
+     "With the Zephyrs breathing",
+     "Picture from the title page: swans on the water, wind blowing from a cloud"
+    ],
+    [
+     "Eyes upward",
+     "Picture from the title page: a large fish on the waves, stars in the sky"
+    ]
+   ],
    "h1": "Symbols and Emblems",
    "by": "Joachim Camerarius, 1605",
    "lead": "A physician from Nuremberg gathered four hundred plants, animals, birds and fish. He retold what the ancients wrote about them and explained what each one teaches.",
@@ -293,6 +343,31 @@
     "Animaux",
     "Oiseaux",
     "Poissons"
+   ],
+   "rows": [
+    "Le livre",
+    "Comment est fait un emblème",
+    "En quoi il diffère de Ripa",
+    "Où il a servi",
+    "Qui a fait le livre"
+   ],
+   "ends": [
+    [
+     "Dieu y pourvoyant, tout fleurira",
+     "Image de la page de titre : un arbre chargé de fruits dans un enclos d’osier, à côté du soleil levant"
+    ],
+    [
+     "La piété pure plaît",
+     "Image de la page de titre : un éléphant tend sa trompe vers un rayon venu du ciel"
+    ],
+    [
+     "Au souffle des Zéphyrs",
+     "Image de la page de titre : des cygnes sur l’eau, le vent souffle d’un nuage"
+    ],
+    [
+     "Les yeux en haut",
+     "Image de la page de titre : un grand poisson sur les vagues, des étoiles dans le ciel"
+    ]
    ],
    "h1": "Symboles et emblèmes",
    "by": "Joachim Camerarius, 1605",
@@ -1040,6 +1115,26 @@
   "ripa-lest": [
    1104,
    1338
+  ],
+  "k1": [
+   460,
+   460
+  ],
+  "k2": [
+   460,
+   460
+  ],
+  "k3": [
+   460,
+   460
+  ],
+  "k4": [
+   460,
+   460
+  ],
+  "polosa": [
+   900,
+   242
   ]
  },
  "imgV": {
